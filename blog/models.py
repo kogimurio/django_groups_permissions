@@ -1,0 +1,9 @@
+from django.db import models
+
+
+class blog(models.Model):
+    title = models.CharField(max_length=200)
+    content = models.TextField(null=True)
+    
+    def __str__(self):
+        return f"{self.title}"

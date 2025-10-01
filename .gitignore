@@ -1,0 +1,23 @@
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Django stuff
+db.sqlite3
+/media/          # uploaded user files (optional, if storing locally)
+/staticfiles/    # static files collected (use collectstatic)
+
+
+# Environment & secrets
+.env
+*.env
+
+/Lib
