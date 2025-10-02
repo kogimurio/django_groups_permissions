@@ -6,3 +6,9 @@
 {% else %}
     <a href="{% url 'login' %}">Login</a>
 {% endif %}
+
+<ul>
+    {% for blog in blogs %}
+        <li><strong>{{blog.title}}</strong>  {{blog.content}} <a href="{% url 'delete' blog.id %}">Delete</a> <a href="{% url 'edit' blog.id %}">Edit</a></li>
+    {% endfor %}
+</ul>

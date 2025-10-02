@@ -1,0 +1,17 @@
+<h2>Edit Blog</h2>
+<form method="post" action="{% url 'edit' blog_post.id %}">
+    {% csrf_token %}
+    <label>Title</label>
+    <input 
+        type="text"
+        name="title"
+        value={{ blog_post.title }}
+    />
+    <label>Content</label>
+    <textarea
+        name="content"
+    >
+        {{ blog_post.content }}
+    </textarea>
+    <button type="submit">Save</button>
+</form>
